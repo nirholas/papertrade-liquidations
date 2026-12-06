@@ -75,6 +75,7 @@
   "mcpName": "io.github.nirholas/papertrade-liquidations",
   "overrides": {
     "semver": "7.8.5",
-    "tslib": "2.8.1"
+    "tslib": "2.8.1",
+    "ws": "^8.23.1"
   }
 }
