@@ -40,8 +40,7 @@ curl -s https://papertrade-liquidations.pages.dev/mcp \
 ## Run it locally
 
 ```bash
-npm install ../papertrade-sdk-0.1.0.tgz viem   # until the SDK is on npm
-npm install
+npm install           # needs Node ^22.20.0 || >=24.5.0; papertrade-sdk comes from GitHub (not on npm)
 cp .dev.vars.example site/.dev.vars
 npm run dev:site      # http://localhost:8794
 npm test && npm run typecheck
